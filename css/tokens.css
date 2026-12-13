@@ -1,0 +1,69 @@
+/* ==========================================================================
+   Design System — Sistemas para Internet · IF Sertão – Campus Salgueiro
+   tokens.css — valores extraídos do manual de identidade visual
+   ========================================================================== */
+
+:root {
+  /* ---------- Paleta base (manual) ---------- */
+  --ds-moss: #87964a;       /* Verde-Musgo */
+  --ds-charcoal: #1b211b;   /* Verde-Carvão */
+  --ds-red: #a83a32;        /* Vermelho */
+  --ds-offwhite: #f1f0e8;   /* Off-White */
+  --ds-sage: #b8c0ae;       /* Cinza Sage */
+
+  /* ---------- Tokens semânticos (use estes nos componentes) ---------- */
+  --color-bg: var(--ds-charcoal);
+  --color-surface: color-mix(in srgb, var(--ds-moss) 8%, var(--ds-charcoal));
+  --color-text: var(--ds-offwhite);
+  --color-text-muted: var(--ds-sage);
+
+  --color-primary: var(--ds-moss);
+  --color-primary-hover: color-mix(in srgb, var(--ds-offwhite) 14%, var(--ds-moss));
+  --color-on-primary: var(--ds-charcoal);
+
+  --color-accent: var(--ds-red);
+  --color-accent-hover: color-mix(in srgb, var(--ds-offwhite) 12%, var(--ds-red));
+  --color-on-accent: var(--ds-offwhite);
+
+  --color-border: var(--ds-moss);
+  --color-border-muted: color-mix(in srgb, var(--ds-sage) 35%, transparent);
+  --color-focus: var(--ds-offwhite);
+
+  /* ---------- Tipografia ---------- */
+  --font-brand: "Unique", "Inter", system-ui, sans-serif; /* logomarca (fonte própria do manual) */
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* H1 40/Bold · H2 32/SemiBold · H3 24/SemiBold · P 16/Regular (manual) */
+  --text-h1-size: 40px;  --text-h1-weight: 700;
+  --text-h2-size: 32px;  --text-h2-weight: 600;
+  --text-h3-size: 24px;  --text-h3-weight: 600;
+  --text-p-size: 16px;   --text-p-weight: 400;
+  /* Texto auxiliar (S) e legenda (L): tamanhos não definidos no manual */
+  --text-s-size: 14px;   --text-s-weight: 400;
+  --text-l-size: 12px;   --text-l-weight: 400;
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+
+  /* ---------- Espaçamentos (manual: 8 / 16 / 24 / 32) ---------- */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+
+  /* ---------- Arredondamento ---------- */
+  --radius-sm: 8px;    /* padrão do manual: campos, botões pequenos */
+  --radius-md: 12px;   /* botões grandes */
+  --radius-lg: 16px;   /* painéis (não consta no manual) */
+  --radius-pill: 999px;
+
+  /* ---------- Dimensões de componentes ---------- */
+  --field-height: 48px;      /* campos: altura 48, raio 8 */
+  --btn-lg-height: 48px;     /* altura dos botões não consta no manual */
+  --btn-lg-width: 200px;
+  --btn-sm-height: 40px;
+  --btn-sm-width: 120px;
+
+  /* ---------- Movimento ---------- */
+  --transition: 150ms ease;
+}
